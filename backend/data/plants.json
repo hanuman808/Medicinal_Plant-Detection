@@ -1,0 +1,1041 @@
+[
+  {
+    "name": "Neem",
+    "scientific_name": "Azadirachta indica",
+    "family": "Meliaceae",
+    "description": "Neem is a medicinal tree widely used in Ayurveda for its antibacterial, antifungal, antiviral, and anti-inflammatory properties. Every part of the tree, including leaves, bark, seeds, and flowers, has medicinal value.",
+    "medicinalUses": [
+      "Treats skin infections",
+      "Purifies blood",
+      "Improves oral health",
+      "Boosts immunity",
+      "Natural insect repellent"
+    ],
+    "image": "/images/neem.jpeg"
+  },
+  {
+    "name": "Aloevera",
+    "scientific_name": "Aloe barbadensis miller",
+    "family": "Asphodelaceae",
+    "description": "A succulent plant species famous for its thick, fleshy green leaves containing a soothing gel widely used in skincare and alternative medicine.",
+    "medicinalUses": [
+      "Soothes sunburns and skin irritation",
+      "Moisturizes skin",
+      "Promotes wound healing",
+      "Supports digestive health when consumed"
+    ],
+    "image": "/images/aloevera.jpg"
+  },
+  {
+    "name": "Amla",
+    "scientific_name": "Phyllanthus emblica",
+    "family": "Phyllanthaceae",
+    "description": "Also known as Indian Gooseberry, this tree produces small, round, yellowish-green fruits that are incredibly rich in Vitamin C and antioxidants.",
+    "medicinalUses": [
+      "Enhances immunity",
+      "Improves hair growth and health",
+      "Supports healthy digestion",
+      "Acts as a powerful antioxidant"
+    ],
+    "image": "/images/amla.jpg"
+  },
+  {
+    "name": "Amruthaballi",
+    "scientific_name": "Tinospora cordifolia",
+    "family": "Menispermaceae",
+    "description": "Commonly known as Giloy, this herbaceous vine is highly revered in traditional medicine as a versatile immunity booster and rejuvenator.",
+    "medicinalUses": [
+      "Manages chronic fevers",
+      "Boosts immune system functionality",
+      "Reduces stress and anxiety",
+      "Helps regulate blood sugar levels"
+    ],
+    "image": "/images/amruthaballi.jpg"
+  },
+  {
+    "name": "Arali",
+    "scientific_name": "Nerium oleander",
+    "family": "Apocynaceae",
+    "description": "An evergreen shrub or small tree cultivated for its beautiful flowers. Note: All parts of this plant are highly toxic if ingested.",
+    "medicinalUses": [
+      "Cultivated widely for ornamental landscaping",
+      "Used carefully in traditional medicine for skin diseases",
+      "Serves as a natural windbreak and soil stabilizer"
+    ],
+    "image": "/images/arali.jpeg"
+  },
+  {
+    "name": "Ashoka",
+    "scientific_name": "Saraca asoca",
+    "family": "Fabaceae",
+    "description": "A beautiful rain-forest tree highly prized in Indian tradition, especially known for its striking orange-yellow flowers and medicinal bark.",
+    "medicinalUses": [
+      "Manages female gynecological disorders",
+      "Reduces skin inflammation",
+      "Acts as a natural uterine tonic",
+      "Relieves abdominal pain"
+    ],
+    "image": "/images/ashoka.jpeg"
+  },
+  {
+    "name": "Astma_weed",
+    "scientific_name": "Euphorbia hirta",
+    "family": "Euphorbiaceae",
+    "description": "A hairy, herbaceous tropical plant frequently used in traditional herbalism to target respiratory conditions.",
+    "medicinalUses": [
+      "Relieves asthma and bronchitis symptoms",
+      "Eases gastrointestinal distress",
+      "Treats minor skin wounds and rashes",
+      "Acts as a natural anti-inflammatory agent"
+    ],
+    "image": "/images/astma_weed.jpeg"
+  },
+  {
+    "name": "Badipala",
+    "scientific_name": "Erythrina variegata",
+    "family": "Fabaceae",
+    "description": "Also known as the Indian Coral Tree, this showy deciduous tree features bright red blossoms and is utilized in folk remedies.",
+    "medicinalUses": [
+      "Eases joint pain and arthritis symptoms",
+      "Helps clear parasitic intestinal worms",
+      "Promotes restful sleep",
+      "Used in traditional fever remedies"
+    ],
+    "image": "/images/badipala.jpeg"
+  },
+  {
+    "name": "Balloon Vine",
+    "scientific_name": "Cardiospermum halicacabum",
+    "family": "Sapindaceae",
+    "description": "A climbing plant notable for its unique balloon-like, inflated seed pods. It is popular in herbal therapy for joint and skin care.",
+    "medicinalUses": [
+      "Reduces joint pain and stiffness",
+      "Treats eczema and itchy skin conditions",
+      "Acts as a natural anti-inflammatory",
+      "Promotes hair growth"
+    ],
+    "image": "/images/balloon_vine.jpeg"
+  },
+  {
+    "name": "Bamboo",
+    "scientific_name": "Bambusa vulgaris",
+    "family": "Poaceae",
+    "description": "A fast-growing, woody perennial grass utilized worldwide for structural materials, culinary dishes, and traditional medicine.",
+    "medicinalUses": [
+      "Eco-friendly building and crafting material",
+      "Young shoots used as a nutrient-rich food source",
+      "Leaves used to brew antioxidant-rich teas",
+      "Promotes healthy hair, skin, and nails due to high silica content"
+    ],
+    "image": "/images/bamboo.jpeg"
+  },
+  {
+    "name": "Beans",
+    "scientific_name": "Phaseolus vulgaris",
+    "family": "Fabaceae",
+    "description": "A widely cultivated annual legume grown globally for its highly nutritious edible seeds and green pods.",
+    "medicinalUses": [
+      "Provides an excellent source of plant-based protein",
+      "Supports digestive health with high dietary fiber",
+      "Helps manage healthy blood sugar levels",
+      "Rich in essential vitamins and minerals"
+    ],
+    "image": "/images/beans.jpeg"
+  },
+  {
+    "name": "Betel",
+    "scientific_name": "Piper betle",
+    "family": "Piperaceae",
+    "description": "A glossy, heart-shaped leaf vine deeply rooted in Asian traditions, valued for its digestive and stimulant properties.",
+    "medicinalUses": [
+      "Acts as a traditional post-meal digestive aid",
+      "Freshens breath and improves oral hygiene",
+      "Relieves cough and cold symptoms when warmed",
+      "Provides minor antiseptic properties"
+    ],
+    "image": "/images/betel.jpeg"
+  },
+  {
+    "name": "Bhrami",
+    "scientific_name": "Bacopa monnieri",
+    "family": "Plantaginaceae",
+    "description": "A creeping, perennial herb native to wetlands, highly celebrated in Ayurvedic medicine as a premier brain tonic.",
+    "medicinalUses": [
+      "Enhances memory and cognitive function",
+      "Reduces stress, anxiety, and cortisol levels",
+      "Improves focus and concentration spans",
+      "Supports overall central nervous system health"
+    ],
+    "image": "/images/bhrami.jpeg"
+  },
+  {
+    "name": "Bringaraja",
+    "scientific_name": "Eclipta prostrata",
+    "family": "Asteraceae",
+    "description": "A small creeping herb famously dubbed the 'King of Hair' in traditional medicine for its profound affinity for hair revitalization.",
+    "medicinalUses": [
+      "Prevents premature hair greying and balding",
+      "Strengthens hair roots and boosts growth",
+      "Supports liver detoxification",
+      "Soothes skin inflammation and allergies"
+    ],
+    "image": "/images/bringaraja.jpeg"
+  },
+  {
+    "name": "Camphor",
+    "scientific_name": "Cinnamomum camphora",
+    "family": "Lauraceae",
+    "description": "A large evergreen tree whose wood yields a distinct, aromatic white substance widely used for therapeutic cooling and clearing sensations.",
+    "medicinalUses": [
+      "Relieves skin itching and irritation",
+      "Soothes muscle aches and joint pain when applied topically",
+      "Clears respiratory congestion via vapor inhalation",
+      "Acts as a natural insect repellent"
+    ],
+    "image": "/images/camphor.jpeg"
+  },
+  {
+    "name": "Caricature",
+    "scientific_name": "Graptophyllum pictum",
+    "family": "Acanthaceae",
+    "description": "An ornamental tropical shrub recognizable by its variegated, colorful foliage, often used in folk remedies for minor injuries.",
+    "medicinalUses": [
+      "Soothes swelling and cuts when applied topically",
+      "Used traditionally to treat hemorrhoids",
+      "Functions as a decorative landscape plant"
+    ],
+    "image": "/images/caricature.jpeg"
+  },
+  {
+    "name": "Castor",
+    "scientific_name": "Ricinus communis",
+    "family": "Euphorbiaceae",
+    "description": "A perennial shrub bearing seed pods that produce a thick, nourishing oil famously utilized for centuries in skincare and purgative treatments.",
+    "medicinalUses": [
+      "Acts as a powerful, traditional laxative",
+      "Deeply moisturizes dry skin and scalp",
+      "Promotes thicker eyebrows, eyelashes, and hair growth",
+      "Reduces localized joint pain and swelling"
+    ],
+    "image": "/images/castor.jpg"
+  },
+  {
+    "name": "Catharanthus",
+    "scientific_name": "Catharanthus roseus",
+    "family": "Apocynaceae",
+    "description": "Commonly known as Madagascar Periwinkle, this hardy flowering plant contains alkaloids crucial to modern cancer medications.",
+    "medicinalUses": [
+      "Source of modern anti-cancer drugs (vinblastine and vincristine)",
+      "Used traditionally to help manage blood sugar levels",
+      "Soothes wasp stings and insect bites",
+      "Grown as an ornamental garden plant"
+    ],
+    "image": "/images/catharanthus.jpeg"
+  },
+  {
+    "name": "Chakte",
+    "scientific_name": "Caesalpinia bonduc",
+    "family": "Fabaceae",
+    "description": "A thorny, climbing shrub yielding hard, gray seeds often called 'Fever Nuts' due to their traditional therapeutic uses.",
+    "medicinalUses": [
+      "Alleviates intermittent fevers",
+      "Reduces painful abdominal tumors and cysts",
+      "Combats internal parasitic infections",
+      "Manages menstrual irregularities"
+    ],
+    "image": "/images/chakte.jpeg"
+  },
+  {
+    "name": "Chilly",
+    "scientific_name": "Capsicum annuum",
+    "family": "Solanaceae",
+    "description": "A pungent fruit spice plant containing capsaicin, utilized worldwide to add heat to cuisines and as a topical pain relief compound.",
+    "medicinalUses": [
+      "Boosts metabolism and aids weight management",
+      "Provides temporary topical relief for joint and muscle pain",
+      "Rich source of Vitamin C and antioxidants",
+      "Enhances culinary flavors globally"
+    ],
+    "image": "/images/chilly.jpeg"
+  },
+  {
+    "name": "Citron lime (herelikai)",
+    "scientific_name": "Citrus medica",
+    "family": "Rutaceae",
+    "description": "A large, fragrant citrus fruit with a thick rind, widely used in traditional pickling and remedies targeting digestive relief.",
+    "medicinalUses": [
+      "Relieves nausea, vomiting, and motion sickness",
+      "Improves appetite and digestion",
+      "Provides a concentrated dose of Vitamin C",
+      "Juice serves as a natural skin cleanser"
+    ],
+    "image": "/images/citron_lime.jpeg"
+  },
+  {
+    "name": "Coffee",
+    "scientific_name": "Coffea arabica",
+    "family": "Rubiaceae",
+    "description": "A popular tropical shrub bearing berries that yield coffee beans, famous globally for its stimulant caffeine content and rich aroma.",
+    "medicinalUses": [
+      "Enhances mental alertness and focus",
+      "Boosts metabolic rate and physical performance",
+      "Provides a rich source of dietary antioxidants",
+      "Exfoliates skin when used in topical cosmetic scrubs"
+    ],
+    "image": "/images/coffee.jpeg"
+  },
+  {
+    "name": "Common rue(naagdalli)",
+    "scientific_name": "Ruta graveolens",
+    "family": "Rutaceae",
+    "description": "An aromatic, blue-green herb historically planted as a protective charm, utilized in home remedies for earaches and insect control.",
+    "medicinalUses": [
+      "Relieves minor earache symptoms when prepared correctly",
+      "Soothes digestive gas and menstrual cramps",
+      "Acts as a potent natural insect repellent",
+      "Reduces inflammation from muscle sprains"
+    ],
+    "image": "/images/common_rue.jpeg"
+  },
+  {
+    "name": "Coriender",
+    "scientific_name": "Coriandrum sativum",
+    "family": "Apiaceae",
+    "description": "An annual culinary herb where both the aromatic fresh leaves (cilantro) and dried seeds are extensively used for food flavoring and digestive health.",
+    "medicinalUses": [
+      "Eases bloating, gas, and digestive discomfort",
+      "Helps regulate healthy blood sugar and cholesterol",
+      "Rich in antimicrobial and antioxidant agents",
+      "Provides an essential culinary garnishing and spice base"
+    ],
+    "image": "/images/coriender.jpeg"
+  },
+  {
+    "name": "Curry",
+    "scientific_name": "Murraya koenigii",
+    "family": "Rutaceae",
+    "description": "A highly aromatic small tree native to India, whose flavorful green leaves are an indispensable staple in South Asian cooking and hair care.",
+    "medicinalUses": [
+      "Improves digestive enzymes and combats morning sickness",
+      "Strengthens hair roots and prevents premature greying",
+      "Assists in healthy weight management",
+      "Protects liver function with high antioxidant profiles"
+    ],
+    "image": "/images/curry.jpeg"
+  },
+  {
+    "name": "Doddpathre",
+    "scientific_name": "Plectranthus amboinicus",
+    "family": "Lamiaceae",
+    "description": "Commonly known as Indian Borage or Mexican Mint, this fleshy, aromatic herb is a classic home remedy for respiratory ailments.",
+    "medicinalUses": [
+      "Relieves severe cough, cold, and asthma symptoms",
+      "Eases infant colic and stomach aches",
+      "Soothes insect bites and itchy skin conditions",
+      "Can be dipped in batter and fried as a nutritious snack"
+    ],
+    "image": "/images/doddpathre.jpeg"
+  },
+  {
+    "name": "Drumstick",
+    "scientific_name": "Moringa oleifera",
+    "family": "Moringaceae",
+    "description": "Often called the 'Miracle Tree', every single part of this fast-growing plant is exceptionally rich in dense vitamins, minerals, and proteins.",
+    "medicinalUses": [
+      "Acts as a powerful, energy-boosting nutritional supplement",
+      "Reduces systemic inflammation throughout the body",
+      "Lowers blood pressure and cholesterol profiles",
+      "Provides robust antioxidant protection"
+    ],
+    "image": "/images/drumstick.jpeg"
+  },
+  {
+    "name": "Ekka",
+    "scientific_name": "Calotropis gigantea",
+    "family": "Apocynaceae",
+    "description": "Known as the Crown Flower, this resilient shrub produces a milky latex. It holds ritual value and specific traditional external medical applications.",
+    "medicinalUses": [
+      "Relieves localized joint pain and swelling when leaves are warmed",
+      "Traditional application for treating painful foot corns",
+      "Root bark used carefully for respiratory congestion",
+      "Provides sturdy fibers used traditionally for making ropes"
+    ],
+    "image": "/images/ekka.jpeg"
+  },
+  {
+    "name": "Eucalyptus",
+    "scientific_name": "Eucalyptus globulus",
+    "family": "Myrtaceae",
+    "description": "A tall, aromatic tree whose leaves yield a sharp, refreshing essential oil universally renowned for clearing breathing pathways.",
+    "medicinalUses": [
+      "Clears blocked sinuses and treats severe nasal congestion",
+      "Provides relief from muscle fatigue and joint pain",
+      "Acts as an effective antiseptic for minor skin wounds",
+      "Commonly featured in therapeutic aromatherapy diffusers"
+    ],
+    "image": "/images/eucalyptus.jpeg"
+  },
+  {
+    "name": "Ganigale",
+    "scientific_name": "Plumeria rubra",
+    "family": "Apocynaceae",
+    "description": "Popularly known as Frangipani, this tree displays fragrant blossoms and produces a milky sap used cautiously in topical folk healing.",
+    "medicinalUses": [
+      "Soothes itchy skin rashes and minor sores",
+      "Provides an exotic, soothing fragrance for oils and perfumes",
+      "Grown widely as a beautiful, ornamental temple flower",
+      "Helps calm inflammation when applied as a leaf poultice"
+    ],
+    "image": "/images/ganigale.jpeg"
+  },
+  {
+    "name": "Ganike",
+    "scientific_name": "Solanum nigrum",
+    "family": "Solanaceae",
+    "description": "Commonly known as Black Nightshade, this small annual herb produces delicate berries and greens traditionally used to treat mouth and stomach ulcers.",
+    "medicinalUses": [
+      "Heals painful mouth ulcers and stomach ulcers quickly",
+      "Supports liver health and addresses jaundice recovery",
+      "Reduces internal organ inflammation",
+      "Leaves can be prepared as a nutritious, therapeutic green vegetable"
+    ],
+    "image": "/images/ganike.jpeg"
+  },
+  {
+    "name": "Gasagase",
+    "scientific_name": "Papaver somniferum",
+    "family": "Papaveraceae",
+    "description": "The poppy plant, whose tiny oilseeds (poppy seeds) are widely utilized in culinary baking, sweets, and traditional cooling drinks.",
+    "medicinalUses": [
+      "Promotes restful sleep and combats insomnia",
+      "Soothes dry cough symptoms",
+      "Adds a distinct texture and nutty flavor to culinary dishes",
+      "Hydrates skin when crushed into a paste"
+    ],
+    "image": "/images/gasagase.jpeg"
+  },
+  {
+    "name": "Ginger",
+    "scientific_name": "Zingiber officinale",
+    "family": "Zingiberaceae",
+    "description": "A widely cultivated underground rhizome famous for its warming pungent spice flavor and unparalleled ability to treat nausea and digestive upset.",
+    "medicinalUses": [
+      "Provides rapid relief from motion sickness, morning sickness, and nausea",
+      "Combats coughs, sore throats, and cold symptoms",
+      "Reduces muscle soreness and osteoarthritic discomfort",
+      "Stimulates active digestive enzymes"
+    ],
+    "image": "/images/ginger.jpeg"
+  },
+  {
+    "name": "Globe Amarnath",
+    "scientific_name": "Gomphrena globosa",
+    "family": "Amaranthaceae",
+    "description": "An edible flowering plant known for its clover-like purple flower heads, used in traditional teas to promote detoxification.",
+    "medicinalUses": [
+      "Helps lower elevated blood pressure levels",
+      "Soothes painful respiratory conditions like asthma and coughs",
+      "Rich in protective, free-radical scavenging antioxidants",
+      "Cultivated globally as a vibrant ornamental flower"
+    ],
+    "image": "/images/globe_amarnath.jpeg"
+  },
+  {
+    "name": "Guava",
+    "scientific_name": "Psidium guajava",
+    "family": "Myrtaceae",
+    "description": "A popular tropical tree producing sweet fruits, alongside young green leaves that hold exceptional medicinal benefits for blood sugar and oral health.",
+    "medicinalUses": [
+      "Improves blood sugar regulation and insulin sensitivity",
+      "Relieves diarrhea and digestive cramping",
+      "Infused leaf tea serves as a soothing sore throat gargle",
+      "Fruit provides an exceptional dose of dietary fiber and Vitamin C"
+    ],
+    "image": "/images/guava.jpeg"
+  },
+  {
+    "name": "Henna",
+    "scientific_name": "Lawsonia inermis",
+    "family": "Lythraceae",
+    "description": "A flowering shrub whose dried, powdered leaves produce a rich, natural reddish-brown dye widely used for hair care and traditional body art.",
+    "medicinalUses": [
+      "Provides natural cosmetic body art and hair coloring",
+      "Cools the body and scalp when applied topically",
+      "Strengthens hair shafts and seals hair cuticles",
+      "Exhibits mild antifungal activity against skin conditions"
+    ],
+    "image": "/images/henna.jpeg"
+  },
+  {
+    "name": "Hibiscus",
+    "scientific_name": "Hibiscus rosa-sinensis",
+    "family": "Malvaceae",
+    "description": "A showy tropical flower whose petals and leaves are excellent natural conditioners for hair and can be brewed into a tart, vitamin-rich tea.",
+    "medicinalUses": [
+      "Conditions hair naturally and reduces dandruff flakes",
+      "Lowers blood pressure when consumed as a herbal tea",
+      "Improves skin elasticity and brightness",
+      "Rich in anthocyanins and cellular antioxidants"
+    ],
+    "image": "/images/hibiscus.jpeg"
+  },
+  {
+    "name": "Honge",
+    "scientific_name": "Pongamia pinnata",
+    "family": "Fabaceae",
+    "description": "Also known as Karanja, this eco-friendly tree produces seeds whose bitter oil is extensively used for biodiesel and treating stubborn skin diseases.",
+    "medicinalUses": [
+      "Treats skin conditions like eczema, psoriasis, and scabies",
+      "Acts as a sustainable feedstock source for biodiesel production",
+      "Relieves localized rheumatic joint pain",
+      "Twigs used traditionally as organic tooth-cleaning sticks"
+    ],
+    "image": "/images/honge.jpeg"
+  },
+  {
+    "name": "Insulin",
+    "scientific_name": "Chamaecostus cuspidatus",
+    "family": "Costaceae",
+    "description": "Nicknamed the 'Insulin Plant' because of the popular traditional practice of chewing its fresh leaves to assist in blood glucose management.",
+    "medicinalUses": [
+      "Helps lower blood sugar levels in diabetic individuals",
+      "Improves overall digestion and gut health",
+      "Acts as a mild, natural diuretic",
+      "Provides cellular antioxidant defense mechanisms"
+    ],
+    "image": "/images/insulin.jpeg"
+  },
+  {
+    "name": "Jackfruit",
+    "scientific_name": "Artocarpus heterophyllus",
+    "family": "Moraceae",
+    "description": "The tree that produces the largest tree-borne fruit in the world. Unripe fruit serves as a popular fibrous meat substitute, while leaves hold medicinal value.",
+    "medicinalUses": [
+      "Unripe fruit serves as an excellent, high-fiber meat alternative",
+      "Rich in complex carbohydrates, providing sustained energy",
+      "Leaves used in traditional remedies to help manage diabetes",
+      "Seeds are highly nutritious and edible when cooked"
+    ],
+    "image": "/images/jackfruit.jpeg"
+  },
+  {
+    "name": "Jasmine",
+    "scientific_name": "Jasminum officinale",
+    "family": "Oleaceae",
+    "description": "A prized climbing shrub famous for its intensely fragrant white flowers, used globally in teas, perfumes, and stress-relief aromatherapy.",
+    "medicinalUses": [
+      "Calms the mind, reducing stress, anxiety, and tension",
+      "Adds a fragrant aroma to teas and cosmetic products",
+      "Soothes skin irritations when formulated into oils",
+      "Improves sleep quality through relaxing scent profiles"
+    ],
+    "image": "/images/jasmine.jpeg"
+  },
+  {
+    "name": "Kamakasturi",
+    "scientific_name": "Ocimum basilicum var. pilosum",
+    "family": "Lamiaceae",
+    "description": "Known as Lemon Basil or Hoary Basil, this highly aromatic herb produces mucilaginous seeds that act as an exceptional summer body coolant.",
+    "medicinalUses": [
+      "Cools body temperature when seeds are soaked and consumed",
+      "Relieves indigestion, flatulence, and stomach cramps",
+      "Juice from leaves relieves minor skin itching",
+      "Lends a bright citrus-herbal note to culinary preparations"
+    ],
+    "image": "/images/kamakasturi.jpeg"
+  },
+  {
+    "name": "Kambajala",
+    "scientific_name": "Briedelia retusa",
+    "family": "Phyllanthaceae",
+    "description": "A deciduous forest tree whose astringent bark paste is used in traditional rural communities to dress minor wounds and treat cattle ailments.",
+    "medicinalUses": [
+      "Astringent properties help speed up minor wound healing",
+      "Bark decoction used traditionally to relieve joint pain",
+      "Utilized extensively in traditional veterinary medicine",
+      "Wood serves as a durable timber resource"
+    ],
+    "image": "/images/kambajala.jpeg"
+  },
+  {
+    "name": "Kasambruge",
+    "scientific_name": "Senna occidentalis",
+    "family": "Fabaceae",
+    "description": "Commonly called Coffee Senna, this plant's roasted seeds have been used as a caffeine-free coffee substitute, while leaves address skin issues.",
+    "medicinalUses": [
+      "Acts as a natural remedy for constipation",
+      "Soothes skin conditions like ringworm and eczema",
+      "Roasted seeds used traditionally as a herbal coffee substitute",
+      "Helps reduce internal inflammation"
+    ],
+    "image": "/images/kasambruge.jpeg"
+  },
+  {
+    "name": "Kepala",
+    "scientific_name": "Ixora coccinea",
+    "family": "Rubiaceae",
+    "description": "Commonly known as Flame of the Woods, this dense flowering shrub features bright red blossom clusters utilized in traditional Ayurvedic remedies.",
+    "medicinalUses": [
+      "Root decoction used to soothe diarrhea and dysentery",
+      "Flowers used in washes to clear skin sores and rashes",
+      "Grown extensively as a popular ornamental hedge",
+      "Helps relieve bloodshot or burning eyes when filtered carefully"
+    ],
+    "image": "/images/kepala.jpeg"
+  },
+  {
+    "name": "Kohlrabi",
+    "scientific_name": "Brassica oleracea var. gongylodes",
+    "family": "Brassicaceae",
+    "description": "A stout, biennial vegetable cultivated for its crisp, swollen spherical stem, packed with dietary fiber and essential nutrients.",
+    "medicinalUses": [
+      "Supports excellent digestive health through high fiber",
+      "Provides a strong dose of Vitamin C and potassium",
+      "Contains glucosinolates that protect cellular health",
+      "Versatile, crisp culinary ingredient eaten raw or cooked"
+    ],
+    "image": "/images/kohlrabi.jpeg"
+  },
+  {
+    "name": "Lantana",
+    "scientific_name": "Lantana camara",
+    "family": "Verbenaceae",
+    "description": "A highly adaptive and invasive flowering shrub. While toxic to livestock, its leaves find careful traditional use as an antimicrobial wash.",
+    "medicinalUses": [
+      "Provides antimicrobial properties for cleaning skin ulcers",
+      "Warmed leaf poultices help soothe swelling and cuts",
+      "Insects find its pungent leaves naturally repellent",
+      "Displays attractive, color-changing flowers"
+    ],
+    "image": "/images/lantana.jpeg"
+  },
+  {
+    "name": "Lemon",
+    "scientific_name": "Citrus limon",
+    "family": "Rutaceae",
+    "description": "A globally beloved citrus fruit tree valued for its sour culinary juice, high concentration of Vitamin C, and robust cleansing properties.",
+    "medicinalUses": [
+      "Boosts immunity and skin brightness via high Vitamin C",
+      "Aids digestion and freshens metabolic waste functions",
+      "Acts as a powerful natural food preservative",
+      "Essential flavoring agent in food and beverages worldwide"
+    ],
+    "image": "/images/lemon.jpeg"
+  },
+  {
+    "name": "Lemongrass",
+    "scientific_name": "Cymbopogon citratus",
+    "family": "Poaceae",
+    "description": "A tall perennial grass emitting a crisp, citrus aroma due to its essential oil content, widely used in refreshing herbal teas and insect repellents.",
+    "medicinalUses": [
+      "Relieves bloating and digestive spasms when brewed as tea",
+      "Citronella oil contents keep mosquitoes and insects away",
+      "Reduces fever and cold symptoms safely",
+      "Adds a bright, signature citrus flavor to Asian culinary dishes"
+    ],
+    "image": "/images/lemongrass.jpeg"
+  },
+  {
+    "name": "Malabar Nut",
+    "scientific_name": "Justicia adhatoda",
+    "family": "Acanthaceae",
+    "description": "Famously known as Vasa or Adhatoda, this medicinal shrub is highly celebrated in Ayurvedic medicine for its powerful respiratory clearing abilities.",
+    "medicinalUses": [
+      "Acts as a potent bronchodilator to open airways",
+      "Liquefies stubborn mucus and eases severe coughing",
+      "Relieves localized swelling and joint pain",
+      "Eases symptoms of bronchitis and asthma"
+    ],
+    "image": "/images/malabar_nut.jpeg"
+  },
+  {
+    "name": "Malabar Spinach",
+    "scientific_name": "Basella alba",
+    "family": "Basellaceae",
+    "description": "A fast-growing, soft-stemmed climbing vine with thick, succulent semi-mucilaginous leaves that make a highly nutritious hot-weather green vegetable.",
+    "medicinalUses": [
+      "Provides an excellent source of iron, calcium, and Vitamin A",
+      "High mucilage content naturally relieves constipation",
+      "Cools internal body heat during hot seasons",
+      "Soothes mouth ulcers when chewed gently"
+    ],
+    "image": "/images/malabar_spinach.jpeg"
+  },
+  {
+    "name": "Mango",
+    "scientific_name": "Mangifera indica",
+    "family": "Anacardiaceae",
+    "description": "The 'King of Fruits' tree, producing exceptionally sweet tropical stone fruits, while its young leaves and seed kernels are used to manage blood sugar.",
+    "medicinalUses": [
+      "Fruit supplies an outstanding source of Vitamin A, C, and fiber",
+      "Tender leaves help regulate blood glucose levels in tea form",
+      "Astringent seed powder helps control diarrhea symptoms",
+      "Protects gut linings with specialized polyphenols"
+    ],
+    "image": "/images/mango.jpeg"
+  },
+  {
+    "name": "Marigold",
+    "scientific_name": "Tagetes erecta",
+    "family": "Asteraceae",
+    "description": "A bright yellow-orange flower widely grown for festive garlands, whose essential oils provide excellent pest control and skin healing benefits.",
+    "medicinalUses": [
+      "Protects garden crops from root nematodes and insect pests",
+      "Soothes minor skin wounds, acne, and rashes",
+      "Provides vibrant yellow natural dyes for textiles",
+      "Essential floral element for celebratory decorations"
+    ],
+    "image": "/images/marigold.jpeg"
+  },
+  {
+    "name": "Mint",
+    "scientific_name": "Mentha piperita",
+    "family": "Lamiaceae",
+    "description": "A fast-spreading herb packed with refreshing menthol, globally recognized for its immediate ability to cool the breath and soothe upset stomachs.",
+    "medicinalUses": [
+      "Relieves symptoms of Irritable Bowel Syndrome (IBS) and gas",
+      "Refreshes oral hygiene and neutralizes bad breath",
+      "Inhalation clears sinuses and relieves headaches",
+      "Adds a cool, aromatic finish to drinks and foods"
+    ],
+    "image": "/images/mint.jpeg"
+  },
+  {
+    "name": "Nolavembu",
+    "scientific_name": "Andrographis paniculata",
+    "family": "Acanthaceae",
+    "description": "Known as the 'King of Bitters' or Kalmegh, this small herb is a cornerstone traditional remedy for managing viral fevers and liver conditions.",
+    "medicinalUses": [
+      "Effectively manages viral fevers, dengue, and chikungunya symptoms",
+      "Protects liver health and stimulates proper bile flow",
+      "Boasts powerful natural antiviral and antibacterial properties",
+      "Purifies blood and addresses skin toxicities"
+    ],
+    "image": "/images/nolavembu.jpeg"
+  },
+  {
+    "name": "Nerale",
+    "scientific_name": "Syzygium cumini",
+    "family": "Myrtaceae",
+    "description": "Also known as Jamun or Black Plum, this tree yields dark purple, astringent fruits. Its seeds are highly prized for lowering blood sugar levels.",
+    "medicinalUses": [
+      "Seed powder significantly helps regulate blood sugar in diabetes",
+      "Improves digestion and treats acute diarrhea",
+      "Astringent properties strengthen oral gums",
+      "Fruit provides a rich profile of anthocyanin antioxidants"
+    ],
+    "image": "/images/nerale.jpeg"
+  },
+  {
+    "name": "Nooni",
+    "scientific_name": "Morinda citrifolia",
+    "family": "Rubiaceae",
+    "description": "Commonly called Noni or Indian Mulberry, this tropical tree bears unique bumpy fruits used to produce a health-tonic juice rich in cell-protecting compounds.",
+    "medicinalUses": [
+      "Eases chronic joint pain and arthritic inflammation",
+      "Boosts overall energy, stamina, and cellular health",
+      "Enhances immune system responses",
+      "Helps regulate healthy blood pressure levels"
+    ],
+    "image": "/images/nooni.jpeg"
+  },
+  {
+    "name": "Onion",
+    "scientific_name": "Allium cepa",
+    "family": "Amaryllidaceae",
+    "description": "A globally cultivated pungent bulb rich in sulfur compounds and quercetin, utilized fundamentally in cooking and traditional wound care.",
+    "medicinalUses": [
+      "Supports heart health by improving cholesterol profiles",
+      "Fresh juice relieves inflammation from bee stings and insect bites",
+      "Provides rich prebiotic fibers to feed beneficial gut bacteria",
+      "Serves as an indispensable flavor foundation for global cuisine"
+    ],
+    "image": "/images/onion.jpeg"
+  },
+  {
+    "name": "Padri",
+    "scientific_name": "Stereospermum chelonoides",
+    "family": "Bignoniaceae",
+    "description": "A sacred Ayurvedic forest tree whose fragrant flowers and root bark comprise an essential component of the famous Dashamula (ten roots) formula.",
+    "medicinalUses": [
+      "Reduces systemic inflammation and fever symptoms",
+      "Soothes respiratory difficulty and asthma",
+      "Balances internal digestive heat",
+      "Used extensively in traditional post-partum tonic care"
+    ],
+    "image": "/images/padri.jpeg"
+  },
+  {
+    "name": "Palak (Spinach)",
+    "scientific_name": "Spinacia oleracea",
+    "family": "Amaranthaceae",
+    "description": "A nutrient-dense green leafy annual veggie packed with iron, vitamins, and minerals essential for healthy blood and vision.",
+    "medicinalUses": [
+      "Supplies iron to support healthy red blood cell production",
+      "Protects eye health via high lutein and zeaxanthin content",
+      "Helps regulate blood pressure through natural dietary nitrates",
+      "Promotes bone health with a rich profile of Vitamin K"
+    ],
+    "image": "/images/palak.jpeg"
+  },
+  {
+    "name": "Papaya",
+    "scientific_name": "Carica papaya",
+    "family": "Caricaceae",
+    "description": "A tropical tree bearing sweet orange fruit rich in the digestive enzyme papain. Its fresh leaves are famously used to help elevate low blood platelets.",
+    "medicinalUses": [
+      "Leaf juice helps rapidly increase platelet counts during dengue fever",
+      "Papain enzyme aids in breaking down heavy proteins and eases digestion",
+      "Exfoliates dead skin cells when applied topically as a face mask",
+      "Provides high levels of lycopene and Vitamin C"
+    ],
+    "image": "/images/papaya.jpeg"
+  },
+  {
+    "name": "Parijatha",
+    "scientific_name": "Nyctanthes arbor-tristis",
+    "family": "Oleaceae",
+    "description": "Commonly known as Night-flowering Jasmine, this sacred shrub drops its highly fragrant flowers at dawn. Its leaves are an unmatched traditional remedy for sciatica.",
+    "medicinalUses": [
+      "Leaf extract provides profound relief from chronic sciatica and joint pain",
+      "Combats stubborn malaria and intermittent fevers",
+      "Eases dry cough symptoms",
+      "Acts as a powerful natural anti-inflammatory agent"
+    ],
+    "image": "/images/parijatha.jpeg"
+  },
+  {
+    "name": "Pea",
+    "scientific_name": "Pisum sativum",
+    "family": "Fabaceae",
+    "description": "A climbing green legume cultivated for its small, round nutritious seeds contained within pods, offering clean plant-based nutrition.",
+    "medicinalUses": [
+      "Excellent source of plant protein and dietary fiber",
+      "Supports steady, healthy blood sugar regulation",
+      "Provides key minerals like iron and zinc",
+      "Widely enjoyed fresh or cooked in global meals"
+    ],
+    "image": "/images/pea.jpeg"
+  },
+  {
+    "name": "Pepper",
+    "scientific_name": "Piper nigrum",
+    "family": "Piperaceae",
+    "description": "The 'King of Spices', black pepper produces small dried berries containing piperine, which dramatically enhances the absorption of other nutrients.",
+    "medicinalUses": [
+      "Significantly boosts the bio-absorption of other herbs like turmeric",
+      "Relieves throat congestion, cough, and excess mucus",
+      "Stimulates hydrochloric acid in the stomach for better digestion",
+      "Provides rich thermogenic and antioxidant effects"
+    ],
+    "image": "/images/pepper.jpeg"
+  },
+  {
+    "name": "Pomegranate",
+    "scientific_name": "Punica granatum",
+    "family": "Lythraceae",
+    "description": "A fruit-bearing shrub whose deep red, juicy seed arils and astringent rind are loaded with exceptionally powerful cardiovascular antioxidants.",
+    "medicinalUses": [
+      "Supports heart health and helps improve arterial blood flow",
+      "Astringent rind decoction controls severe diarrhea and dysentery",
+      "Combats dental plaque and gum inflammation",
+      "Provides deep anti-aging and anti-inflammatory cellular benefits"
+    ],
+    "image": "/images/pomegranate.jpeg"
+  },
+  {
+    "name": "Pumpkin",
+    "scientific_name": "Cucurbita pepo",
+    "family": "Cucurbitaceae",
+    "description": "A large creeping vine producing large squash fruits whose nutrient-packed seeds are widely valued for prostate and parasitic health.",
+    "medicinalUses": [
+      "Seeds help naturally expel internal intestinal parasites",
+      "Supports healthy prostate function via zinc-dense seed oils",
+      "Flesh provides rich beta-carotene for skin and eye health",
+      "Low-calorie, fiber-dense food source"
+    ],
+    "image": "/images/pumpkin.jpeg"
+  },
+  {
+    "name": "Raddish",
+    "scientific_name": "Raphanus sativus",
+    "family": "Brassicaceae",
+    "description": "A crisp, pungent root vegetable that acts as a natural diuretic and sulfur-rich detoxifier for the liver and gallbladder.",
+    "medicinalUses": [
+      "Flushes out the urinary tract and prevents kidney stones",
+      "Supports liver detoxification and helps clear jaundice symptoms",
+      "Aids digestion and clears stagnant sinus congestion",
+      "Low-calorie root vegetable great for weight management"
+    ],
+    "image": "/images/raddish.jpeg"
+  },
+  {
+    "name": "Rose",
+    "scientific_name": "Rosa damascena",
+    "family": "Rosaceae",
+    "description": "An elegant, thorny flowering shrub whose petals yield refreshing rose water, widely utilized to calm skin inflammation and cool the eyes.",
+    "medicinalUses": [
+      "Acts as a gentle, soothing skin toner and cleanser",
+      "Cools and refreshes burning, tired eyes safely",
+      "Lifts mood and alleviates anxiety through aromatic compounds",
+      "Petal jam (Gulkand) reduces internal body acidity"
+    ],
+    "image": "/images/rose.jpeg"
+  },
+  {
+    "name": "Sampige",
+    "scientific_name": "Magnolia champaca",
+    "family": "Magnoliaceae",
+    "description": "A large evergreen tree famed for its intensely fragrant cream-yellow blossoms, used traditionally to scent oils and treat vertigo.",
+    "medicinalUses": [
+      "Blossom oils help soothe headaches and vertigo symptoms",
+      "Provides a luxury fragrance base for perfumes and traditional cosmetics",
+      "Bark decoction used carefully to reduce fevers",
+      "Cultivated as a sacred, ornamental tree near temples"
+    ],
+    "image": "/images/sampige.jpeg"
+  },
+  {
+    "name": "Sapota",
+    "scientific_name": "Manilkara zapota",
+    "family": "Sapotaceae",
+    "description": "Also known as Chickoo, this evergreen tropical tree produces exceptionally sweet, grainy brown fruits that offer quick, natural energy.",
+    "medicinalUses": [
+      "Provides rapid, clean energy via natural glucose and fructose",
+      "High tannin content offers natural anti-inflammatory gut protection",
+      "Supports healthy bowel movements with rich dietary fiber",
+      "Contains calcium and phosphorus to support bone maintenance"
+    ],
+    "image": "/images/sapota.jpeg"
+  },
+  {
+    "name": "Seethaashoka",
+    "scientific_name": "Saraca indica",
+    "family": "Fabaceae",
+    "description": "Often used interchangeably with the true Ashoka tree, this variety is highly regarded in traditional systems for managing women's hormonal balance.",
+    "medicinalUses": [
+      "Regulates excessive menstrual bleeding and cramping",
+      "Calms reproductive system inflammation",
+      "Acts as a protective uterine tonic",
+      "Soothes skin conditions when prepared as a bark wash"
+    ],
+    "image": "/images/seethaashoka.jpeg"
+  },
+  {
+    "name": "Seethapala",
+    "scientific_name": "Annona squamosa",
+    "family": "Annonaceae",
+    "description": "Commonly known as Custard Apple, this tree produces sweet, creamy fruits, while its leaves possess potent natural anti-lice properties.",
+    "medicinalUses": [
+      "Leaf paste acts as a highly effective remedy against head lice",
+      "Fruit supplies an excellent source of Vitamin C and magnesium",
+      "Supports healthy weight gain and muscle function during recovery",
+      "Root extracts used traditionally to manage acute dysentery"
+    ],
+    "image": "/images/seethapala.jpeg"
+  },
+  {
+    "name": "Spinach1",
+    "scientific_name": "Spinacia oleracea var. alternative",
+    "family": "Amaranthaceae",
+    "description": "A distinct cultivation variant of standard nutritional spinach, providing rich plant iron and dense chlorophyll content.",
+    "medicinalUses": [
+      "Boosts hemoglobin levels to help combat anemia",
+      "Delivers high antioxidant value via plant carotenoids",
+      "Alkalizes body tissues and supports digestion",
+      "Rich in essential trace minerals"
+    ],
+    "image": "/images/spinach1.jpeg"
+  },
+  {
+    "name": "Tamarind",
+    "scientific_name": "Tamarindus indica",
+    "family": "Fabaceae",
+    "description": "A massive shade tree producing tart, pod-like fruits rich in tartaric acid, used as a souring agent in cooking and a traditional joint poultice.",
+    "medicinalUses": [
+      "Warmed leaf/pulp paste relieves severe joint swelling and sprains",
+      "Acts as a natural, mild laxative and digestive aid",
+      "Essential sour culinary flavoring agent across tropical cultures",
+      "Rich source of Vitamin C and minerals"
+    ],
+    "image": "/images/tamarind.jpeg"
+  },
+  {
+    "name": "Taro",
+    "scientific_name": "Colocasia esculenta",
+    "family": "Araceae",
+    "description": "A tropical plant grown for its starchy, fibrous root corms and large elephant-ear leaves, which must always be cooked thoroughly to neutralize calcium oxalate.",
+    "medicinalUses": [
+      "Provides a rich source of complex carbohydrates and fiber",
+      "Supports long-lasting energy levels",
+      "Contains significant amounts of Vitamin E and B6",
+      "Leaves used in unique traditional steamed culinary rolls"
+    ],
+    "image": "/images/taro.jpeg"
+  },
+  {
+    "name": "Tecoma",
+    "scientific_name": "Tecoma stans",
+    "family": "Bignoniaceae",
+    "description": "Known as Yellow Bells, this ornamental flowering shrub contains unique alkaloids traditionally studied for anti-diabetic activity.",
+    "medicinalUses": [
+      "Leaves used in folk medicine to help lower high blood sugar",
+      "Acts as a mild diuretic to flush toxins",
+      "Grown widely for vibrant, ornamental yellow garden landscapes",
+      "Soothes mild stomach distress when brewed carefully"
+    ],
+    "image": "/images/tecoma.jpeg"
+  },
+  {
+    "name": "Thumbe",
+    "scientific_name": "Leucas aspera",
+    "family": "Lamiaceae",
+    "description": "A small, wild white-flowered herb widely used in traditional rural remedies to counter respiratory issues and venomous insect bites.",
+    "medicinalUses": [
+      "Leaf juice nasal drops used traditionally for severe chronic headaches",
+      "Applied topically to neutralize minor scorpion and snake bites",
+      "Soothes skin allergies and scabies",
+      "Clears respiratory congestion and colds"
+    ],
+    "image": "/images/thumbe.jpeg"
+  },
+  {
+    "name": "Tomato",
+    "scientific_name": "Solanum lycopersicum",
+    "family": "Solanaceae",
+    "description": "A globally ubiquitous savory fruit crop loaded with lycopene, an antioxidant famous for protecting skin and supporting heart health.",
+    "medicinalUses": [
+      "Lycopene content protects cells from sun damage and aging",
+      "Supports healthy blood pressure via natural potassium",
+      "Boosts immune functions with high Vitamin C levels",
+      "Forms a foundational structural ingredient in global cooking"
+    ],
+    "image": "/images/tomato.jpeg"
+  },
+  {
+    "name": "Tulsi",
+    "scientific_name": "Ocimum sanctum",
+    "family": "Lamiaceae",
+    "description": "The 'Queen of Herbs' or Holy Basil, this highly sacred adaptogenic plant is unmatched in its ability to relieve stress and clear respiratory blockages.",
+    "medicinalUses": [
+      "Acts as a powerful adaptogen to lower stress and cortisol",
+      "Rapidly relieves coughs, colds, and bronchial congestion",
+      "Boosts overall immunity and wards off infections",
+      "Purifies air quality when grown around living spaces"
+    ],
+    "image": "/images/tulsi.jpeg"
+  },
+  {
+    "name": "Turmeric",
+    "scientific_name": "Curcuma longa",
+    "family": "Zingiberaceae",
+    "description": "A golden-yellow medicinal rhizome containing curcumin, universally revered as one of nature's most potent anti-inflammatory and antiseptic agents.",
+    "medicinalUses": [
+      "Provides profound, natural anti-inflammatory joint relief",
+      "Acts as a fast antiseptic for minor cuts and burns",
+      "Brightens skin tone and clears acne blemishes",
+      "Supports healthy liver detoxification and overall immunity"
+    ],
+    "image": "/images/turmeric.jpeg"
+  }
+]

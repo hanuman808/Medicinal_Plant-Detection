@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+numpy
+tensorflow
+Pillow
+matplotlib
+pymongo
+certifi
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
+google-generativeai
+requests
+openai

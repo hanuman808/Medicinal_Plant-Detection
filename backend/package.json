@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "axios": "^1.13.6",
+    "mongodb": "^7.1.1",
+    "uvicorn": "^0.0.1-security"
+  }
+}
